@@ -25,9 +25,13 @@ dnf5 install -y \
     iftop \
     podlet \
     sccache \
-&& chown root:sssd /usr/libexec/sssd/selinux_child \
-&& restorecon /usr/libexec/sssd/selinux_child \
-&& setcap cap_setgid,cap_setuid=p /usr/libexec/sssd/selinux_child
+    mumble \
+    ptyxis \
+    perf \
+    shellcheck \
+    markdownlint-cli2 \
+    python3-devel \
+    python3-tkinter
 
 # Use a COPR Example:
 dnf5 -y copr enable derenderkeks/proxmox-backup-client
